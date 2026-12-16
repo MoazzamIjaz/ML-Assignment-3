@@ -22,7 +22,7 @@ Clustering works on data that has no labels. It puts similar records together, w
 | Hierarchical | Joins or splits groups one step at a time and draws a dendrogram | No (cut the tree) | Limited | Depends on linkage |
 | DBSCAN | Expands clusters through crowded areas using ε and MinPts | No | Yes | Any |
 
-![Clustering](Images/Clustering.png)
+![Clustering](Images1/Clustering.png)
 
 ### Artificial Neural Networks
 A neural network has an input layer, hidden layers and an output layer. Every neuron calculates `z = Σ w·x + b` and passes it through an activation such as ReLU or sigmoid. Training is a repeating cycle:
@@ -32,7 +32,7 @@ A neural network has an input layer, hidden layers and an output layer. Every ne
 3. **Backpropagation:** apply the chain rule to find ∂L/∂w and ∂L/∂b
 4. **Update:** `w ← w − η·∂L/∂w` and `b ← b − η·∂L/∂b`
 
-![ANN and Backpropagation](Images/ANN-Backpropagation.png)
+![ANN and Backpropagation](Images1/ANN-Backpropagation.png)
 
 ## 🧠 What I Learned
 
@@ -60,9 +60,9 @@ A neural network has an input layer, hidden layers and an output layer. Every ne
 
 | K-Means and elbow curve | DBSCAN point types |
 |---|---|
-| ![K-Means](Images/Q1_KMeans.png) | ![DBSCAN](Images/Q2_DBSCAN.png) |
+| ![K-Means](Images1/Q1_KMeans.png) | ![DBSCAN](Images1/Q2_DBSCAN.png) |
 | **Single vs complete linkage** | **Learning rate comparison** |
-| ![Dendrogram](Images/Q3_Dendrogram.png) | ![Learning rate](Images/Q5_Learning_Rate.png) |
+| ![Dendrogram](Images1/Q3_Dendrogram.png) | ![Learning rate](Images1/Q5_Learning_Rate.png) |
 
 ## 📝 Summary
 Clustering discovers groups without being told the answers. K-Means is quick, hierarchical clustering is easy to read and DBSCAN copes with noise and odd shapes. Neural networks improve by predicting, measuring the error and correcting their weights, and the learning rate strongly affects how well this goes.
