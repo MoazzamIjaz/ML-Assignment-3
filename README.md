@@ -7,9 +7,9 @@
 | Course | Machine Learning Fundamentals (AIC354) |
 | Instructor | Mam Raheela Shahzadi |
 | Programme | SP24 BCS |
-| Student | Tayyab Sajjad – CIIT/SP24-BCS-046/SWL |
+| Student | Moazzam Ijaz – CIIT/SP24-BCS-013/SWL |
 
-📄 Full report: [Assignment-03.pdf](Assignment-03.pdf)
+📄 Full report: [Assignment-03 (2).pdf](Assignment-03 (2).pdf)
 
 ## 📌 Introduction
 
